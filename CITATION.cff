@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "이 저장소를 인용할 때 아래 정보를 사용해 주세요. / If you use this repository, please cite it as below."
+title: "Zero to 머신러닝 딥러닝 Master (수정판) — 예제 코드"
+type: software
+authors:
+  - name: "otololism"
+    alias: "otoloism"
+abstract: "무료 교재 「Zero to 머신러닝 딥러닝 Master」(수학 기초부터 딥러닝·LLM까지 5권 164절)의 예제 코드 저장소. 코드가 있는 157개 절의 실습 코드 963블록을 .py 스크립트와 .ipynb 노트북으로 제공하며, 105개 절은 CPU 환경에서 실행을 검증했습니다."
+repository-code: "https://github.com/otoloism/Zero_to_ML_Master"
+url: "https://mldict.net"
+license: MIT
+keywords:
+  - machine-learning
+  - deep-learning
+  - llm
+  - python
+  - numpy
+  - pytorch
+  - korean
+  - tutorial
+  - textbook
+references:
+  - type: book
+    title: "Zero to 머신러닝 딥러닝 Master (수정판)"
+    authors:
+      - name: "otololism"
+    url: "https://wikidocs.net/book/21464"
